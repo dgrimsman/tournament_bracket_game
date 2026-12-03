@@ -1,8 +1,9 @@
 # 🏀 Game Theory Tournament Competition
 *A probabilistic March-Madness–style bracket competition for the class*
 
-This project simulates a 64-team single-elimination tournament.  
-Each student submits **5 brackets**, and we run many simulated tournaments (e.g., 1,000,000).  
+This project simulates a 64-team single-elimination tournament. There will be 2 competitions:  
+1. Each student submits **5 brackets**, and we run many simulated tournaments (e.g., 1,000,000). No AI allowed in strategic thinking.
+2. Each student submits **5 brackets**, and we run many simulated tournaments (e.g., 1,000,000). AI can be used as much as you want.
 
 Each team receives a strength value `vᵢ ∈ (0,1)` drawn from a probability distribution.  
 Game outcomes are probabilistic:
@@ -114,7 +115,7 @@ Examples:
 
 ## 📥 Bracket Submission Format
 
-Students submit a CSV file:
+Students submit two CSV files (one for the no-AI competition and one for the yes-AI competition) with the following format:
 
 ```
 student,bracket_name,g1,g2,...,g63
